@@ -67,16 +67,27 @@ than including everything found on the event page.
 
 - **Gareth Young** is the guiding teacher; he signs the Teacher's Note. The note is drafted
   for him but he should always review and rewrite before send — his name is on it.
+- **Gareth's Chan teacher is Guo Gu** (Jimmy Yu), Tallahassee Chan Center — Master Sheng Yen's
+  Dharma Drum lineage. Gareth wants to start using Chan quotations in future issues. Preferred
+  sources: Guo Gu's *Passing Through the Gateless Barrier* (cite by case number) and *Silent
+  Illumination*, and Master Sheng Yen's books (e.g. *Faith in Mind*). Cite text, case/section,
+  and translator, same as the Dhammapada. Zhiyi (Thursday series) is Tiantai, not Chan.
 - **Bashor Homeless Men's Shelter operates Nov 1 – Mar 31 only.** Include it in the
   Oct/Nov–Mar newsletters; leave it out Apr–Sep. Projects there: prepare 30+ daytime lunch
   sacks ahead, then reheat, plate, and serve on a Saturday evening.
+- **Annual Coffee and Socks Drive + Scarves** for Bashor (mid-Nov to mid-Dec; Folgers, white
+  men's athletic socks, knitted scarves; bin in the lobby). It arrives by email and has no
+  calendar event on the site, and that's fine. It goes in the Community Service section only,
+  not Special Events. The "Shrine" in the email is the Shrine of the Immaculate Conception,
+  which hosts the shelter.
 - **Nicholas House** is the year-round service partner — "helps families experiencing
   homelessness achieve self-sufficiency" (their own mission language). Note: Red Clay's
   Community Service page still calls it "a rehabilitation center for unhoused families,"
   which is inaccurate; the newsletter intentionally departs from that wording.
 - Other service partners not usually named: Atlanta Mission, Toco Hills Alliance, Casa Alterna.
 - **Series to track across months:** Working with Mind (Yogacara, 5 sessions: Aug 1, Sep 5,
-  Oct 3, Nov 7, Dec 5 in 2026) and Chanting with Gareth Young (7 sessions).
+  Oct 3, Nov 7, Dec 5 in 2026) and Chanting with Gareth Young (6 sessions per the site, final one Dec 12, 2026). When
+  these notes and the website disagree, the website wins; notes can go stale.
 
 ## Known site inconsistencies
 
@@ -112,6 +123,6 @@ Verify these rather than copying blindly:
 - **Calendar link:** always its own link on "Calendar," never bundled with the homepage link
   under one combined label.
 - **Featured Events:** end each blurb with "Learn more and register **here**," hyperlinked on
-  "here."
+  "here." Exception: if the blurb says registration isn't required, use "Learn more **here**."
 - **Regular Programs (Wednesday/Thursday):** end with "Learn more **here**" (no "and
   register" — these are standing weekly sits, not registrations), hyperlinked on "here."
