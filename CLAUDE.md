@@ -77,7 +77,8 @@ than including everything found on the event page.
   sacks ahead, then reheat, plate, and serve on a Saturday evening.
 - **Annual Coffee and Socks Drive + Scarves** for Bashor (mid-Nov to mid-Dec; Folgers, white
   men's athletic socks, knitted scarves; bin in the lobby). It arrives by email and has no
-  calendar event on the site, and that's fine. It goes in the Community Service section only,
+  calendar event on the site, and that's fine. Trust the email's dates (e.g. the bin's end
+  date); don't flag them for Gareth. It goes in the Community Service section only,
   not Special Events. The "Shrine" in the email is the Shrine of the Immaculate Conception,
   which hosts the shelter.
 - **Nicholas House** is the year-round service partner — "helps families experiencing
@@ -85,9 +86,27 @@ than including everything found on the event page.
   Community Service page still calls it "a rehabilitation center for unhoused families,"
   which is inaccurate; the newsletter intentionally departs from that wording.
 - Other service partners not usually named: Atlanta Mission, Toco Hills Alliance, Casa Alterna.
+- **Service projects appear only when dated.** The Community Service page lists past projects
+  undated and says events are "individually scheduled on Red Clay's calendar." If no service
+  event is on the calendar for the month, list nothing beyond what's confirmed (e.g. the
+  Coffee and Socks Drive) — don't ask Gareth to fill the gap. This applies to Bashor during
+  its Nov–Mar season too.
+- **Peach Blossom Sangha** is Red Clay's permanent Community Service partner and shares the
+  space for the Sunday afternoon Plum Village program. The "Red Clay and Peach Blossom
+  Sanghas collaborate" line is accurate; no need to re-verify.
 - **Series to track across months:** Working with Mind (Yogacara, 5 sessions: Aug 1, Sep 5,
-  Oct 3, Nov 7, Dec 5 in 2026) and Chanting with Gareth Young (6 sessions per the site, final one Dec 12, 2026). When
-  these notes and the website disagree, the website wins; notes can go stale.
+  Oct 3, Nov 7, Dec 5 in 2026; ends with the December 2026 issue) and Chanting with Gareth
+  Young (as of Dec 2026 the site lists 8 bi-monthly Saturday sessions, Aug 1, 2026 – Dec 11,
+  2027; earlier it said 6 ending Dec 12, 2026). When these notes and the website disagree,
+  the website wins; notes can go stale.
+- **Ben Connelly's books:** his event page (event-6869862) lists *Inside the Grass Hut* and
+  *Inside Vasubandhu's Yogacara*. The November 2026 issue also named *Inside the Flower Garland
+  Sutra*, which isn't on the page; stick to the page's list unless verified.
+- **Mindful Moments** is the name of RCS's monthly cultural event series (per the movie night
+  event pages). The site titles events plainly ("Movie Night - How to Cook Your Life"); the
+  newsletter's "Mindful Moments Movie Night: *Title*" is intentional and accurate.
+- The Wednesday page spells **Sister Chan Khong** as "Chan Kong"; the newsletter uses the
+  standard "Chan Khong."
 
 ## Known site inconsistencies
 
@@ -111,6 +130,15 @@ Verify these rather than copying blindly:
 - Keep the existing inline-CSS table structure and the warm palette (`#8b3a2a`, `#d98c5f`,
   `#fbeee2`, `#fff5ea`). Inline styles only — no `<style>` blocks or external CSS.
 - Event listings stay third person even though the note is first person.
+- **Location wording:** say "in person" (e.g. "attend in person or by Zoom"), not "in
+  Chamblee." Chamblee appears only in the street address. Hyphenate only before a noun
+  ("in-person chanting"); otherwise "in person."
+  This also applies to event-listing detail lines: describe the mode of attendance as
+  "In person & Zoom" or "In person", never "Red Clay Sangha & Zoom" or "Red Clay Sangha
+  (in person)". The street address is the only place the venue name/city appears. Before
+  finalizing, grep the file for "Chamblee" and "Red Clay Sangha &" / "Red Clay Sangha (" and
+  fix any hits outside the address block. (The December 2026 issue shipped with
+  "Red Clay Sangha & Zoom" in listings.)
 
 ### Link text conventions
 
@@ -126,3 +154,12 @@ Verify these rather than copying blindly:
   "here." Exception: if the blurb says registration isn't required, use "Learn more **here**."
 - **Regular Programs (Wednesday/Thursday):** end with "Learn more **here**" (no "and
   register" — these are standing weekly sits, not registrations), hyperlinked on "here."
+- **List-section titles (Retreats & Study, Special Events):** link each event title to its
+  event page, styled quietly — `color:#8b3a2a; text-decoration:none;` inside the `<strong>`.
+  Color signals clickability; no underline keeps the lists from looking busy. Underlines stay
+  only on in-sentence links ("here," "Calendar," "website").
+- **Regular Programs titles stay unlinked** (except Wednesday/Thursday's "here"). Weekly
+  attendees don't need per-sit links, and seven colored titles read as busy. The section's
+  closing note links the website and the Calendar instead.
+- Only link where a reader would actually click — registration or planning pages. Coffee and
+  Socks Drive has no event page; the Community Service page link covers it.
