@@ -1,6 +1,6 @@
 # Red Clay Sangha Monthly Newsletter
 
-`index.html` is a table-based HTML email, rebuilt each month and sent to the sangha mailing
+`newsletter.html` is a table-based HTML email, rebuilt each month and sent to the sangha mailing
 list. It is a fragment, not a full document — no `<html>`/`<head>`/`<body>`, since it gets
 pasted into the mail platform's editor.
 
@@ -99,9 +99,11 @@ than including everything found on the event page.
   Young (as of Dec 2026 the site lists 8 bi-monthly Saturday sessions, Aug 1, 2026 – Dec 11,
   2027; earlier it said 6 ending Dec 12, 2026). When these notes and the website disagree,
   the website wins; notes can go stale.
-- **Ben Connelly's books:** his event page (event-6869862) lists *Inside the Grass Hut* and
-  *Inside Vasubandhu's Yogacara*. The November 2026 issue also named *Inside the Flower Garland
-  Sutra*, which isn't on the page; stick to the page's list unless verified.
+- **Ben Connelly's books:** his event page (event-6869862) lists *Inside the Grass Hut*,
+  *Inside Vasubandhu's Yogacara*, *Mindfulness and Intimacy*, *Vasubandhu's "Three Natures"*, and
+  *Inside the Flower Garland Sutra* (verified January 2027 draft). *Inside the Flower Garland
+  Sutra* is also the current Wednesday Reading Group book, which replaced *Becoming Yourself* —
+  check the Wednesday page for the current book rather than carrying forward last month's.
 - **Mindful Moments** is the name of RCS's monthly cultural event series (per the movie night
   event pages). The site titles events plainly ("Movie Night - How to Cook Your Life"); the
   newsletter's "Mindful Moments Movie Night: *Title*" is intentional and accurate.
